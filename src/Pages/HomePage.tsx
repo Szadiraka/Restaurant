@@ -1,19 +1,50 @@
-import { useNavigate } from "react-router-dom";
+import Carousel from "../Components/Carousel";
+import Header from "../Components/Header";
 
 const HomePage = () => {
-  const nav = useNavigate();
   return (
-    <>
-      <h1 className="text-3xl font-bold underline text-center mt-7 text-red-400 italic">
-        Hello world
+    <div className="h-screen bg-gray-50">
+      <Header />
+      <h1 className="text-3xl font-bold text-center mt-7 text-green-400 italic">
+        Закажите вкус мира прямо к себе домой
       </h1>
-      <button
-        className="px-4 py-2 bg-blue-500 text-white hover:bg-blue-600 hover:cursor-pointer rounded-2xl ml-3"
-        onClick={() => nav("/Countries")}
-      >
-        Countries
-      </button>
-    </>
+      <div className="border-b border-gray-200 py-4 gap-2  shadow-2xl shadow-gray-100">
+        <p className="text-2xl py-2">
+          Мы — сервис доставки готовых блюд, который превращает обычный день в
+          гастрономическое приключение. У нас вы найдёте огромный выбор
+          вкуснейших блюд со всего света — от классики европейской кухни до
+          экзотики Азии и Латинской Америки.
+        </p>
+        <Carousel />
+        <p className="text-xl">
+          <span className="text-3xl mx-3">🥢</span> Азиатские шедевры — роллы,
+          воки, супы с насыщенным вкусом.
+        </p>
+        <p className="text-xl">
+          <span className="text-3xl mx-3">🍕</span> Европейские хиты — пицца,
+          паста, изысканные закуски.
+        </p>
+        <p className="text-xl">
+          <span className="text-3xl mx-3">🌮</span>
+          Латиноамериканские деликатесы — тако, буррито, пряные соусы.
+        </p>
+        <p className="text-xl">
+          <span className="text-3xl mx-3"> 🥗</span>
+          Здоровое питание — свежие салаты, лёгкие завтраки, полезные блюда{" "}
+        </p>
+        <p className="text-xl my-3">
+          Мы готовим так, чтобы каждый заказ радовал вкусом и качеством. Вам
+          остаётся только выбрать — а мы позаботимся о том, чтобы еда приехала
+          быстро, горячей и аппетитной.
+        </p>
+        <p className="text-xl">
+          <span className="text-3xl mx-3"> 🚀</span>
+          Просто, удобно и вкусно: выбирайте блюда онлайн, оформляйте заказ за
+          пару кликов и наслаждайтесь кулинарным разнообразием без лишних
+          хлопот.
+        </p>
+      </div>
+    </div>
   );
 };
 
